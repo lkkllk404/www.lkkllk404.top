@@ -1,0 +1,15 @@
+---
+import Layout from '../Layout.astro'
+---
+
+<Layout title="404" description="找不到所请求的页面。">
+  <section class="not-found" aria-labelledby="not-found-title">
+    <h1 id="not-found-title">404</h1>
+    <p class="not-found-message">找不到这个页面。</p>
+    <p class="secondary">链接可能已失效或被移走。</p>
+    <nav class="not-found-links" aria-label="页面不存在时的导航">
+      <a href="/">Home</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+  </section>
+</Layout>
