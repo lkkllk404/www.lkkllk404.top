@@ -47,16 +47,7 @@ h2 { font-size: 1.125rem; font-weight: 650; }
 h3 { font-size: 1rem; font-weight: 600; }
 
 .site-shell { max-width: 808px; margin-inline: auto; padding: 0 24px 48px; }
-.site-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  column-gap: 24px;
-  padding-block: 28px;
-  border-bottom: 1px solid var(--border);
-}
-.site-name { color: var(--text); font-weight: 600; text-decoration: none; padding-block: 8px; }
+.site-header { padding-block: 28px; border-bottom: 1px solid var(--border); }
 .site-nav { display: flex; gap: 24px; }
 .site-nav a { display: block; padding-block: 8px; color: var(--secondary); text-decoration: none; }
 .site-nav a[aria-current="page"], .site-nav a:hover { color: var(--text); text-decoration: underline; }
@@ -134,7 +125,7 @@ main { padding-top: 52px; }
 
 @media (max-width: 540px) {
   .site-shell { padding-inline: 20px; }
-  .site-header { padding-block: 16px; column-gap: 16px; }
+  .site-header { padding-block: 16px; }
   .site-nav { gap: 20px; }
   main { padding-top: 36px; }
   .record { grid-template-columns: minmax(0, 1fr); gap: 4px; }
@@ -146,5 +137,5 @@ main { padding-top: 52px; }
 }
 
 @media (pointer: coarse) {
-  .site-name, .site-nav a, .profile-links a, .post-link, .back-link { min-height: 44px; }
+  .site-nav a, .profile-links a, .post-link, .back-link { min-height: 44px; }
 }
